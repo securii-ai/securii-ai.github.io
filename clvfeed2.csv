@@ -1,0 +1,4 @@
+id,title,description,link,image_link,availability,price,condition,google_product_category,brand
+CLV-001,Cleave Lab Mug,A plain ceramic mug for the Cleave test catalog,https://securii-ai.github.io/p/1.html,https://securii-ai.github.io/img/1.jpg,in stock,12.00 USD,new,Home & Garden > Kitchen & Dining > Tableware > Drinkware > Mugs,CleaveLab
+CLV-002,Cleave Lab Notebook,A plain notebook for the Cleave test catalog,https://securii-ai.github.io/p/2.html,https://securii-ai.github.io/img/2.jpg,in stock,8.50 USD,new,Office Supplies > General Office Supplies > Notebooks,CleaveLab
+CLV-003,Cleave Lab Tote,A plain cotton tote for the Cleave test catalog,https://securii-ai.github.io/p/3.html,https://securii-ai.github.io/img/3.jpg,in stock,15.00 USD,new,Apparel & Accessories > Handbags,CleaveLab
